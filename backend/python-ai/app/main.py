@@ -13,3 +13,8 @@ def health():
         "service": "moneylens-python-ai",
         "message": "MoneyLens AI Python service is running",
     }
+
+
+@app.get("/api/v1/ai/status")
+def ai_status():
+    return {"success": True, "service": "python-ai", "status": "ready"}

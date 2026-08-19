@@ -1,3 +1,17 @@
+                 MoneyLens AI
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+     Node.js API              Python AI
+      :5000                     :8000
+          │                       │
+          │                       │
+          └──────────┬────────────┘
+                     │
+                     ▼
+                 MongoDB
+                  :27017
+
 cd backend/node-api
 npm run dev
 
@@ -10,3 +24,12 @@ uvicorn app.main:app --reload --port 8000
 curl http://localhost:5000/health
 
 curl http://localhost:8000/health
+
+mongodb://mongodb:27017/moneylens
+Inside Docker, don't use localhost.
+
+Node container
+     │
+     ├── localhost = Node container
+     │
+     └── mongodb = MongoDB container
