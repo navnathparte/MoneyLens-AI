@@ -17,6 +17,7 @@ npm run dev
 
 
 cd backend/python-ai
+pip freeze > requirements.txt
 source venv/bin/activate
 uvicorn app.main:app --reload --port 8000
 
@@ -33,3 +34,80 @@ Node container
      ├── localhost = Node container
      │
      └── mongodb = MongoDB container
+
+
+
+     Phase 1 — Foundation
+
+Create project structure
+Node.js API
+Python AI service
+PostgreSQL connection
+Environment configuration
+Docker setup
+
+Phase 2 — Document upload
+7. PDF/image upload
+8. File validation
+9. File storage
+10. Document record
+
+
+
+
+Uploaded PDF
+     ↓
+Node
+     ↓
+Python
+     ↓
+Is PDF text-based?
+     │
+   ┌─┴─┐
+ Yes   No
+  │     │
+  ▼     ▼
+Parser  OCR
+  │     │
+  └──┬──┘
+     ▼
+Extracted text
+     ↓
+Document classification
+
+
+
+
+Phase 3 — Document processing
+11. PDF text extraction
+12. OCR for scanned documents
+13. Document-type detection
+14. Structured data extraction
+
+Phase 4 — Financial engine
+15. Bank calculations
+16. Credit-card calculations
+17. Receipt calculations
+18. Invoice/bill calculations
+19. Validation/reconciliation
+
+Phase 5 — AI
+20. AI summary
+21. Categorization
+22. Financial insights
+23. Ask questions about documents
+
+Phase 6 — APIs
+24. Document APIs
+25. Transaction APIs
+26. Summary APIs
+27. Analytics APIs
+28. Chat APIs
+
+Phase 7 — Testing & production
+29. Unit tests
+30. Integration tests
+31. Error handling
+32. Security
+33. Docker
+34. Production deployment

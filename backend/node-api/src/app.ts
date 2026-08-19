@@ -3,7 +3,7 @@ import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
 import dotenv from "dotenv";
-
+import documentRoutes from "./routes/document.routes";
 import { connectDatabase } from "./config/database";
 
 dotenv.config();
@@ -20,9 +20,11 @@ app.get("/health", (_req, res) => {
   res.status(200).json({
     success: true,
     service: "moneylens-node-api",
-    message: "MoneyLens AI Node API is running"
+    message: "MoneyLens AI Node API is running",
   });
 });
+
+app.use("/api/v1/documents", documentRoutes);
 
 const PORT = process.env.PORT || 5050;
 
