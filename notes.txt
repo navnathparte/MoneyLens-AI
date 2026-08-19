@@ -1,0 +1,12 @@
+cd backend/node-api
+npm run dev
+
+
+cd backend/python-ai
+source venv/bin/activate
+uvicorn app.main:app --reload --port 8000
+
+
+curl http://localhost:5000/health
+
+curl http://localhost:8000/health
